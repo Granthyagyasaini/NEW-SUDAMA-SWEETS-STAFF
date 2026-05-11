@@ -1,1 +1,0 @@
-ALTER TABLE public.staff ALTER COLUMN face_descriptor DROP NOT NULL;
